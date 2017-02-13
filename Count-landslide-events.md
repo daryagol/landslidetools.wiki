@@ -1,0 +1,1 @@
+Count landslide events
