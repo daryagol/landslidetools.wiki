@@ -10,8 +10,9 @@ If you want to use it, do the folliwing:
 
 3. Open QGIS and go to the "Plugins" menu. If you don't see "Landlide Tools" there yet, go to "Plugins" -> "Manage and Install Plugins" -> find the "Landslide Tools" in the plugins list and activate it. Now it should appear in your "Plugins" menu. 
 
+The plugin has the following tools:
 
-
+[Count landslide events](https://github.com/daryagol/landslidetools/wiki/Count-landslide-events)
 
 
 
