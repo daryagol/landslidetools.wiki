@@ -5,3 +5,5 @@ The tool offers a simplified calculation of Arias intensity over an area (= exte
 log(R) = 0.54 * M - 1.8, where M is the earthquake magnitude. 
 
 The user can change the formula coefficients, depending on the area they are working in. 
+
+The output raster must exists on the file system; the file will be overwritten. The result is not loaded to the QGIS project immediately but has to be opened via the "Add Raster Layer" dialog. 
